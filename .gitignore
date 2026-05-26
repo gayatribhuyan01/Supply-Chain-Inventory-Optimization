@@ -1,0 +1,11 @@
+# Ignore large data files
+supply_chain.db
+DataCoSupplyChainDataset.csv
+tokenized_access_logs.csv
+
+# Ignore python cache
+__pycache__/
+*.pyc
+
+# Ignore OS files
+.DS_Store
