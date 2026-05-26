@@ -1,7 +1,5 @@
-# Ignore large data files
+# Ignore large SQLite database file (track supply_chain.db.zip instead)
 supply_chain.db
-DataCoSupplyChainDataset.csv
-tokenized_access_logs.csv
 
 # Ignore python cache
 __pycache__/
